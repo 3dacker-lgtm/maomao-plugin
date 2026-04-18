@@ -1,0 +1,187 @@
+2026-04-11T01:14:57.3975464+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T01:21:57.3297753+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T01:31:13.3294485+08:00 [DispatcherUnhandledException] HttpRequestException: An error occurred while sending the request.
+2026-04-11T01:32:56.4240889+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T01:39:06.2222344+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T01:55:31.3687554+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T01:59:36.0666322+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T02:08:01.3017252+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T02:20:14.6821232+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T02:24:54.2337313+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=52620255 and type=971081510 is not found"}
+2026-04-11T02:24:59.9251121+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=52620255 and type=971081510 is not found"}
+2026-04-11T02:25:11.4301255+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=52620255 and type=971081510 is not found"}
+2026-04-11T02:31:48.1457505+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T02:43:40.1205660+08:00 [App] 草稿上架失败: HttpRequestException An error occurred while sending the request.
+2026-04-11T02:45:33.3937920+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T21:16:09.8713205+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-11T23:13:12.4112831+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=52265716 and type=971959765 is not found"})
+2026-04-11T23:13:23.0018116+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=86029514 and type=971959765 is not found"})
+2026-04-11T23:13:23.0022071+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027494 and type=971959765 is not found"})
+2026-04-11T23:13:30.9974320+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027491 and type=971959765 is not found"})
+2026-04-11T23:13:30.9977947+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=89280910 and type=971959765 is not found"})
+2026-04-11T23:20:14.8203639+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T00:22:30.3152761+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T00:28:17.7700685+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T00:36:16.7562188+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T00:41:30.6514127+08:00 [App] 加载模型列表失败: InvalidOperationException 加载模型失败: [sk-wn1***XG5] 该令牌额度已用尽 !token.UnlimitedQuota && token.RemainQuota = -32026 (request id: 202604111641315170261439iWF8vUm)
+2026-04-12T00:43:06.1359359+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T00:49:31.4359775+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T00:59:48.8228741+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T01:09:20.4100787+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:20.4115938+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:30.9479484+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:30.9482420+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:40.9030631+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:40.9033545+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:40.9035281+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:48.9062267+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:09:57.3240849+08:00 [App] 加载类目属性失败: InvalidOperationException 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"}
+2026-04-12T01:10:02.4570493+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:10:46.0553621+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:10:46.0557318+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:10:46.0559020+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:10:52.7799508+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:11:01.8748429+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:11:01.8751144+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:11:10.0708992+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:11:18.4761173+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:11:18.4764286+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:11:37.0175775+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:11:37.0180196+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:12:00.7314376+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:12:15.1762320+08:00 [App] 加载类目属性失败: InvalidOperationException 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"}
+2026-04-12T01:13:11.0913276+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"invalid GetDescriptionCategoryIDRequest.DescriptionTypeId: value must be greater than 0"})
+2026-04-12T01:13:43.9943355+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T01:28:09.7441206+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T01:30:52.3215846+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T01:34:12.0410354+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T01:41:37.3852277+08:00 [App] 加载类目树异常: HttpRequestException The SSL connection could not be established, see inner exception.
+2026-04-12T01:42:08.2832565+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T01:42:20.7500051+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027494 and type=10000001 is not found"})
+2026-04-12T01:42:30.7301424+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17028712 and type=10000001 is not found"})
+2026-04-12T01:42:30.7305194+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=83625738 and type=10000001 is not found"})
+2026-04-12T01:42:37.9692751+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=78833978 and type=10000001 is not found"})
+2026-04-12T01:42:46.9170104+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17028729 and type=10000001 is not found"})
+2026-04-12T01:42:55.0997062+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=72095144 and type=10000001 is not found"})
+2026-04-12T01:43:05.7423195+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027935 and type=10000001 is not found"})
+2026-04-12T01:43:28.3741166+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027933 and type=10000001 is not found"})
+2026-04-12T01:43:40.1338317+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027488 and type=10000001 is not found"})
+2026-04-12T01:43:43.4548118+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027494 and type=10000001 is not found"})
+2026-04-12T01:43:43.4551598+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027906 and type=10000001 is not found"})
+2026-04-12T01:43:49.7869353+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=200001474 and type=10000001 is not found"})
+2026-04-12T01:43:49.7872618+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027496 and type=10000001 is not found"})
+2026-04-12T01:43:52.8737803+08:00 [App] 加载类目属性失败: InvalidOperationException 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=200001474 and type=10000001 is not found"}
+2026-04-12T01:44:17.4401055+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027493 and type=10000001 is not found"})
+2026-04-12T01:44:28.6166022+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027899 and type=10000001 is not found"})
+2026-04-12T01:44:28.6170010+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027904 and type=10000001 is not found"})
+2026-04-12T01:44:54.9335593+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=92130764 and type=10000001 is not found"})
+2026-04-12T01:45:03.2822689+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027495 and type=10000001 is not found"})
+2026-04-12T01:45:40.7555868+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=200001482 and type=10000001 is not found"})
+2026-04-12T01:47:26.6829753+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=200001486 and type=10000001 is not found"})
+2026-04-12T01:47:26.6833437+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=200001293 and type=10000001 is not found"})
+2026-04-12T01:47:33.8420743+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17028993 and type=10000001 is not found"})
+2026-04-12T01:47:33.8425052+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=200001485 and type=10000001 is not found"})
+2026-04-12T01:47:33.8427678+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027490 and type=10000001 is not found"})
+2026-04-12T01:47:43.5067520+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027493 and type=10000001 is not found"})
+2026-04-12T01:47:43.5070916+08:00 [UnobservedTaskException] AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=17027899 and type=10000001 is not found"})
+2026-04-12T01:52:34.5806774+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T01:55:44.1241096+08:00 [App] 启动采集服务失败: HttpListenerException Failed to listen on prefix 'http://127.0.0.1:51888/' because it conflicts with an existing registration on the machine.
+2026-04-12T02:02:28.8629770+08:00 [App] 采集服务异常: HttpListenerException 由于线程退出或应用程序请求，已中止 I/O 操作。
+2026-04-12T02:19:54.9011190+08:00 [App] 采集服务异常: HttpListenerException 由于线程退出或应用程序请求，已中止 I/O 操作。
+2026-04-12T21:04:29.4253151+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T21:04:44.8466958+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T21:14:53.7727100+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T21:18:48.6666648+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T21:24:27.8458705+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T21:24:56.1937249+08:00 [App] 加载类目属性失败: InvalidOperationException 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T21:26:06.0994054+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T21:44:30.2876817+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T21:44:41.1078281+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T21:45:19.1864064+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T21:53:46.4960545+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T21:54:21.4197478+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T21:54:24.3379269+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-12T22:09:08.4694088+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-12T22:09:16.2040047+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-13T20:08:24.7542726+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-13T20:22:21.8540733+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-13T20:23:41.9579569+08:00 [App] 聊天测试失败: InvalidOperationException 聊天测试失败: HTTP 504
+2026-04-13T20:49:40.7963063+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-13T22:23:02.1833730+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-13T23:05:06.7495496+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-13T23:05:16.9280677+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-13T23:05:23.9326829+08:00 [DispatcherUnhandledException] InvalidOperationException: 加载类目属性失败: 400 Bad Request
+{"code":3,"message":"category with level_3_id=1 and type=10000001 is not found"}
+2026-04-13T23:05:28.5691003+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-13T23:05:32.4997380+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.
+2026-04-13T23:38:23.6783866+08:00 [App] 采集服务异常: ObjectDisposedException Cannot access a disposed object. Object name: 'System.Net.HttpListener'.

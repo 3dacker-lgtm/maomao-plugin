@@ -1,0 +1,127 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>草稿编辑 - MaomaoApp</title>
+  <link rel="stylesheet" href="/app.css" />
+  <link rel="stylesheet" href="/draft-edit.css" />
+</head>
+<body>
+  <div class="edit-shell">
+    <header class="edit-header">
+      <div class="edit-header-left">
+        <button class="back-arrow" id="backBtn" aria-label="返回草稿箱">←</button>
+        <div>
+          <div class="edit-title" id="editTitle">草稿编辑</div>
+          <div class="edit-sub" id="editSub">加载中...</div>
+        </div>
+      </div>
+      <div class="edit-actions">
+        <a class="ghost" id="sourceBtn" href="#" target="_blank" rel="noreferrer">打开来源页</a>
+      </div>
+    </header>
+
+    <div class="edit-grid">
+      <section class="panel">
+        <div class="panel-title">基础信息</div>
+        <div class="form-grid">
+          <label class="wide">
+            <span>标题（name）</span>
+            <input type="text" id="fieldName" />
+          </label>
+          <label>
+            <span>Offer ID</span>
+            <input type="text" id="fieldOfferId" />
+          </label>
+          <label>
+            <span>价格</span>
+            <input type="number" id="fieldPrice" step="0.01" />
+          </label>
+          <label>
+            <span>币种代码</span>
+            <input type="text" id="fieldCurrency" value="CNY" />
+          </label>
+          <label>
+            <span>VAT</span>
+            <input type="text" id="fieldVat" value="0" />
+          </label>
+          <label class="wide">
+            <span>描述（description）</span>
+            <textarea id="fieldDescription" rows="5"></textarea>
+          </label>
+          <label class="wide">
+            <span>标签（逗号分隔）</span>
+            <input type="text" id="fieldTags" />
+          </label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">类目与规格</div>
+        <div class="form-grid">
+          <label>
+            <span>description_category_id</span>
+            <input type="text" id="fieldCategoryId" />
+          </label>
+          <label>
+            <span>type_id</span>
+            <input type="text" id="fieldTypeId" />
+          </label>
+          <label>
+            <span>条码 barcode</span>
+            <input type="text" id="fieldBarcode" />
+          </label>
+          <label>
+            <span>深度 depth</span>
+            <input type="number" id="fieldDepth" step="0.01" />
+          </label>
+          <label>
+            <span>宽度 width</span>
+            <input type="number" id="fieldWidth" step="0.01" />
+          </label>
+          <label>
+            <span>高度 height</span>
+            <input type="number" id="fieldHeight" step="0.01" />
+          </label>
+          <label>
+            <span>重量 weight</span>
+            <input type="number" id="fieldWeight" step="0.01" />
+          </label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">图片</div>
+        <label class="full">
+          <span>图片 URL（每行一个）</span>
+          <textarea id="fieldImages" rows="6"></textarea>
+        </label>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">类目属性（JSON 数组）</div>
+        <label class="full">
+          <textarea id="fieldAttributes" rows="8"></textarea>
+        </label>
+      </section>
+
+      <section class="panel">
+        <div class="panel-title">原始草稿数据</div>
+        <textarea id="fieldRaw" rows="10" readonly></textarea>
+      </section>
+    </div>
+
+    <footer class="edit-footer">
+      <div id="editStatus" class="edit-status">等待保存</div>
+      <div class="edit-actions">
+        <button class="ghost" id="reloadBtn">重新加载</button>
+        <button id="saveBtn">保存草稿</button>
+        <button class="danger" id="publishBtn">上架</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/draft-edit.js"></script>
+</body>
+</html>

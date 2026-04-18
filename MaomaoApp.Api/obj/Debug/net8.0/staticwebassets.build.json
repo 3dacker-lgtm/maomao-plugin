@@ -1,0 +1,743 @@
+{
+  "Version": 1,
+  "Hash": "U0DeRT486EpeV3wq1gk2lpI151jhdfuPUJe1pp6nVdk=",
+  "Source": "MaomaoApp.Api",
+  "BasePath": "_content/MaomaoApp.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MaomaoApp.Api\\wwwroot",
+      "Source": "MaomaoApp.Api",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\app.css",
+      "SourceId": "MaomaoApp.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "RelativePath": "app#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "enldc71dr4",
+      "Integrity": "JvlEad4ulSzsS9DIbRmY45sUsrWQfoT5ZDUCav7bkXE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.css"
+    },
+    {
+      "Identity": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\app.js",
+      "SourceId": "MaomaoApp.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "RelativePath": "app#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6nsfnp66fv",
+      "Integrity": "PmYC3bVzne6ilk4uBLXqS2Ug8zBR+EbrLoxBCBziLSU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.js"
+    },
+    {
+      "Identity": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\assets\\logo.png",
+      "SourceId": "MaomaoApp.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "RelativePath": "assets/logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0vn3c87m1x",
+      "Integrity": "dMhs5k9ehkvtlCLIPJh1/FSxtJ+TfGVX5bcqchZnzyE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\logo.png"
+    },
+    {
+      "Identity": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.css",
+      "SourceId": "MaomaoApp.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "RelativePath": "draft-edit#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1ks9uvx0bb",
+      "Integrity": "Lz3W+hXs5yOcLyNJXCvHiPuZKyGZQusu8P0vnMoQGPA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\draft-edit.css"
+    },
+    {
+      "Identity": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.html",
+      "SourceId": "MaomaoApp.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "RelativePath": "draft-edit#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "j8fjwqo7b3",
+      "Integrity": "HSSlUs+6VemxpTc4Tk+N2iKpEDxd5KRMQOrIHPU4bIU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\draft-edit.html"
+    },
+    {
+      "Identity": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.js",
+      "SourceId": "MaomaoApp.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "RelativePath": "draft-edit#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bkfazaad7j",
+      "Integrity": "S7jFrX2DElBy1Ch+cvdVl9kLYZR0mNLJw9NjhAsQ+zk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\draft-edit.js"
+    },
+    {
+      "Identity": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\index.html",
+      "SourceId": "MaomaoApp.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\",
+      "BasePath": "_content/MaomaoApp.Api",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7ia1ig0ckc",
+      "Integrity": "b31XLZTIRshiYQu0Lo3IloHvO8KksCEjrRcooDFdOTQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "app.6nsfnp66fv.js",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "142178"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PmYC3bVzne6ilk4uBLXqS2Ug8zBR+EbrLoxBCBziLSU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 03:32:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6nsfnp66fv"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PmYC3bVzne6ilk4uBLXqS2Ug8zBR+EbrLoxBCBziLSU="
+        }
+      ]
+    },
+    {
+      "Route": "app.css",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17441"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JvlEad4ulSzsS9DIbRmY45sUsrWQfoT5ZDUCav7bkXE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 17 Apr 2026 22:49:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JvlEad4ulSzsS9DIbRmY45sUsrWQfoT5ZDUCav7bkXE="
+        }
+      ]
+    },
+    {
+      "Route": "app.enldc71dr4.css",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\app.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17441"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JvlEad4ulSzsS9DIbRmY45sUsrWQfoT5ZDUCav7bkXE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 17 Apr 2026 22:49:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "enldc71dr4"
+        },
+        {
+          "Name": "label",
+          "Value": "app.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JvlEad4ulSzsS9DIbRmY45sUsrWQfoT5ZDUCav7bkXE="
+        }
+      ]
+    },
+    {
+      "Route": "app.js",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "142178"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PmYC3bVzne6ilk4uBLXqS2Ug8zBR+EbrLoxBCBziLSU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 03:32:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PmYC3bVzne6ilk4uBLXqS2Ug8zBR+EbrLoxBCBziLSU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/logo.0vn3c87m1x.png",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\assets\\logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "100867"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dMhs5k9ehkvtlCLIPJh1/FSxtJ+TfGVX5bcqchZnzyE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 03:29:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0vn3c87m1x"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dMhs5k9ehkvtlCLIPJh1/FSxtJ+TfGVX5bcqchZnzyE="
+        }
+      ]
+    },
+    {
+      "Route": "assets/logo.png",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\assets\\logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "100867"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dMhs5k9ehkvtlCLIPJh1/FSxtJ+TfGVX5bcqchZnzyE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 Jan 2026 03:29:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dMhs5k9ehkvtlCLIPJh1/FSxtJ+TfGVX5bcqchZnzyE="
+        }
+      ]
+    },
+    {
+      "Route": "draft-edit.1ks9uvx0bb.css",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Lz3W+hXs5yOcLyNJXCvHiPuZKyGZQusu8P0vnMoQGPA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:38:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1ks9uvx0bb"
+        },
+        {
+          "Name": "label",
+          "Value": "draft-edit.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Lz3W+hXs5yOcLyNJXCvHiPuZKyGZQusu8P0vnMoQGPA="
+        }
+      ]
+    },
+    {
+      "Route": "draft-edit.bkfazaad7j.js",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6932"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S7jFrX2DElBy1Ch+cvdVl9kLYZR0mNLJw9NjhAsQ+zk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:38:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bkfazaad7j"
+        },
+        {
+          "Name": "label",
+          "Value": "draft-edit.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-S7jFrX2DElBy1Ch+cvdVl9kLYZR0mNLJw9NjhAsQ+zk="
+        }
+      ]
+    },
+    {
+      "Route": "draft-edit.css",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Lz3W+hXs5yOcLyNJXCvHiPuZKyGZQusu8P0vnMoQGPA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:38:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Lz3W+hXs5yOcLyNJXCvHiPuZKyGZQusu8P0vnMoQGPA="
+        }
+      ]
+    },
+    {
+      "Route": "draft-edit.html",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4135"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HSSlUs+6VemxpTc4Tk+N2iKpEDxd5KRMQOrIHPU4bIU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:38:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HSSlUs+6VemxpTc4Tk+N2iKpEDxd5KRMQOrIHPU4bIU="
+        }
+      ]
+    },
+    {
+      "Route": "draft-edit.j8fjwqo7b3.html",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4135"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HSSlUs+6VemxpTc4Tk+N2iKpEDxd5KRMQOrIHPU4bIU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:38:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j8fjwqo7b3"
+        },
+        {
+          "Name": "label",
+          "Value": "draft-edit.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HSSlUs+6VemxpTc4Tk+N2iKpEDxd5KRMQOrIHPU4bIU="
+        }
+      ]
+    },
+    {
+      "Route": "draft-edit.js",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\draft-edit.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6932"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"S7jFrX2DElBy1Ch+cvdVl9kLYZR0mNLJw9NjhAsQ+zk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 13 Apr 2026 13:38:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-S7jFrX2DElBy1Ch+cvdVl9kLYZR0mNLJw9NjhAsQ+zk="
+        }
+      ]
+    },
+    {
+      "Route": "index.7ia1ig0ckc.html",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29468"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b31XLZTIRshiYQu0Lo3IloHvO8KksCEjrRcooDFdOTQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 17 Apr 2026 22:58:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7ia1ig0ckc"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b31XLZTIRshiYQu0Lo3IloHvO8KksCEjrRcooDFdOTQ="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29468"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b31XLZTIRshiYQu0Lo3IloHvO8KksCEjrRcooDFdOTQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 17 Apr 2026 22:58:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b31XLZTIRshiYQu0Lo3IloHvO8KksCEjrRcooDFdOTQ="
+        }
+      ]
+    }
+  ]
+}

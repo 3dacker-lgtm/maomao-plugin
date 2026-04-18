@@ -1,0 +1,107 @@
+﻿:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "PingFang SC", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f6f7fb;
+  color: #1f2937;
+}
+
+.wrap {
+  width: 420px;
+  padding: 12px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 13px;
+}
+
+.settings,
+.actions,
+.output {
+  background: #fff;
+  border: 1px solid #dde2ee;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: #3d4a5d;
+}
+
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #cdd6e7;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  margin-bottom: 8px;
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.btn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.primary {
+  background: #0b72ff;
+  color: #fff;
+}
+
+.secondary {
+  background: #e8edf8;
+  color: #243247;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.copy {
+  border: 1px solid #ccd4e2;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 11px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.status {
+  min-height: 16px;
+  font-size: 12px;
+  color: #334155;
+}
+
+.status.error {
+  color: #c62828;
+}
+
+.status.success {
+  color: #0f7b2b;
+}

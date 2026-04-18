@@ -1,0 +1,651 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MaomaoApp WebUI</title>
+  <link rel="icon" href="/assets/logo.png" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-card">
+        <div class="brand-row">
+          <img class="brand-logo" src="/assets/logo.png" alt="MaomaoApp" />
+          <div>
+            <div class="brand-label">当前账号</div>
+            <div class="brand-name" id="currentAccountName">未设置</div>
+            <div class="brand-sub" id="currentAccountSeller">Seller ID: -</div>
+          </div>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item is-active" data-view="overview">概览</button>
+        <button class="nav-item" data-view="orders">订单管理</button>
+        <button class="nav-item" data-view="products">商品管理</button>
+        <button class="nav-item" data-view="inventory">库存管理</button>
+        <button class="nav-item" data-view="procurement">1688 采购</button>
+        <button class="nav-item" data-view="collect">数据采集</button>
+        <button class="nav-item" data-view="automation">自动化</button>
+        <button class="nav-item sub" data-view="drafts">草稿箱</button>
+        <button class="nav-item" data-view="settings">设置</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="pill">API: <span id="apiHealth">检测中...</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="page-header">
+        <div>
+          <div class="page-title">MaomaoApp WebUI</div>
+          <div class="page-sub" id="pageSubtitle">概览</div>
+        </div>
+        <div class="header-actions">
+          <button class="ghost" id="globalRefresh">刷新全部</button>
+        </div>
+      </header>
+
+      <section class="view is-active" data-view="overview">
+        <div class="overview-grid">
+          <div class="stat-card">
+            <div class="stat-label">账号数量</div>
+            <div class="stat-value" id="overviewAccountsCount">-</div>
+            <div class="stat-sub">已配置的 Ozon 账号</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">草稿数量</div>
+            <div class="stat-value" id="overviewDraftsCount">-</div>
+            <div class="stat-sub">自动化草稿箱</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">服务时间</div>
+            <div class="stat-value" id="overviewHealthTime">-</div>
+            <div class="stat-sub">来自 /api/health</div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">快捷入口</div>
+              <div class="panel-sub">快速进入订单、商品、草稿管理。</div>
+            </div>
+          </div>
+          <div class="quick-grid">
+            <button class="quick-card" data-jump="orders">订单同步</button>
+            <button class="quick-card" data-jump="products">商品管理</button>
+            <button class="quick-card" data-jump="drafts">草稿箱</button>
+            <button class="quick-card" data-jump="settings">账号设置</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="orders">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">订单管理</div>
+              <div class="panel-sub">从 Ozon Seller API 拉取订单列表。</div>
+            </div>
+          </div>
+          <div class="form-grid">
+            <label>
+              <span>开始日期</span>
+              <input type="date" id="orderDateFrom" />
+            </label>
+            <label>
+              <span>结束日期</span>
+              <input type="date" id="orderDateTo" />
+            </label>
+            <label class="wide">
+              <span>状态（逗号分隔）</span>
+              <input type="text" id="orderStatuses" placeholder="awaiting_packaging,delivering" />
+            </label>
+            <label>
+              <span>Limit</span>
+              <input type="number" id="orderLimit" value="50" min="1" max="200" />
+            </label>
+            <div class="form-actions">
+              <button id="orderLoad">加载订单</button>
+              <button class="ghost" id="orderNext">下一页</button>
+            </div>
+          </div>
+          <div class="status-row">
+            <div>Offset: <span id="orderOffset">0</span></div>
+            <div id="orderStatus">等待加载</div>
+          </div>
+        </div>
+        <div class="list" id="orderList"></div>
+      </section>
+
+      <section class="view" data-view="products">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">商品管理</div>
+              <div class="panel-sub">从 Ozon Seller API 拉取商品列表。</div>
+            </div>
+          </div>
+          <div class="form-grid">
+            <label class="wide">
+              <span>Offer ID（逗号分隔）</span>
+              <input type="text" id="productOfferIds" placeholder="offer_001,offer_002" />
+            </label>
+            <label class="wide">
+              <span>Product ID（逗号分隔）</span>
+              <input type="text" id="productIds" placeholder="123456,789012" />
+            </label>
+            <label>
+              <span>Limit</span>
+              <input type="number" id="productLimit" value="50" min="1" max="200" />
+            </label>
+            <label>
+              <span>Last ID</span>
+              <input type="text" id="productLastId" readonly value="-" />
+            </label>
+            <div class="form-actions">
+              <button id="productLoad">加载商品</button>
+              <button class="ghost" id="productMore">下一页</button>
+              <button class="ghost" id="productReset">重置</button>
+            </div>
+          </div>
+          <div class="status-row">
+            <div>总数: <span id="productTotal">-</span></div>
+            <div id="productStatus">等待加载</div>
+          </div>
+        </div>
+        <div class="list" id="productList"></div>
+      </section>
+
+      <section class="view" data-view="inventory">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">库存管理</div>
+              <div class="panel-sub">库存数量、锁定量与批量更新（待接入）。</div>
+            </div>
+          </div>
+          <div class="empty-state">
+            <div class="empty-title">库存中心仍在建设中</div>
+            <div class="empty-sub">你可以先在商品管理中查看库存信息。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="procurement">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">1688 采购</div>
+              <div class="panel-sub">插件采集数据后，会在此处呈现。</div>
+            </div>
+            <div class="panel-actions">
+              <button class="ghost" id="procurementReload">刷新</button>
+            </div>
+          </div>
+          <div class="status-row">
+            <div>状态: <span id="procurementStatus">等待采集</span></div>
+          </div>
+        </div>
+        <div class="list" id="procurementList"></div>
+      </section>
+
+      <section class="view" data-view="collect">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">数据采集</div>
+              <div class="panel-sub">类目树、翻译与属性查询。</div>
+            </div>
+          </div>
+          <div class="collect-grid">
+            <div class="collect-card">
+              <div class="collect-title">类目树</div>
+              <div class="collect-actions">
+                <label class="checkbox">
+                  <input type="checkbox" id="categoryForceRefresh" />
+                  强制刷新
+                </label>
+                <button id="categoryLoad">加载类目树</button>
+              </div>
+              <div class="code-block" id="categoryTree">等待加载</div>
+            </div>
+            <div class="collect-card">
+              <div class="collect-title">类目翻译</div>
+              <textarea id="categoryTranslateInput" placeholder="每行一个类目名称"></textarea>
+              <button id="categoryTranslateBtn">翻译</button>
+              <div class="code-block" id="categoryTranslateResult">-</div>
+            </div>
+            <div class="collect-card">
+              <div class="collect-title">类目属性</div>
+              <label>
+                <span>Category ID</span>
+                <input type="text" id="categoryAttrId" />
+              </label>
+              <label>
+                <span>Type ID（可选）</span>
+                <input type="text" id="categoryTypeId" />
+              </label>
+              <button id="categoryAttrBtn">加载属性</button>
+              <div class="code-block" id="categoryAttrResult">-</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="automation">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">自动化</div>
+              <div class="panel-sub">自动化流程与半自动操作（待接入）。</div>
+            </div>
+          </div>
+          <div class="empty-state">
+            <div class="empty-title">自动化模块正在整合中</div>
+            <div class="empty-sub">建议先使用草稿箱与模型管理功能。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="drafts">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">草稿箱</div>
+              <div class="panel-sub">插件采集并存入草稿箱的商品会显示在此处。</div>
+            </div>
+            <div class="panel-actions">
+              <button class="ghost" id="draftReload">刷新草稿</button>
+            </div>
+          </div>
+          <div class="status-row">
+            <div>草稿数量: <span id="draftCount">0</span></div>
+            <div id="draftStatus">等待加载</div>
+          </div>
+          <div class="form-grid">
+            <label class="wide full">
+              <span>全局默认值键值对（每行一条：属性ID=默认值）</span>
+              <textarea id="defaultValueMapText" rows="4" placeholder="例如：&#10;9048=DEFAULT-MODEL&#10;4191=默认简介&#10;9163="></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="button" class="ghost" id="blockedAttrSaveBtn">保存默认规则</button>
+            </div>
+            <div class="status-row">
+              <div id="defaultRuleStatus">未保存</div>
+            </div>
+          </div>
+        </div>
+        <div class="draft-grid">
+          <div class="list" id="draftList"></div>
+        </div>
+      </section>
+
+      <section class="view" data-view="draft-edit">
+        <div class="panel draft-editor" id="draftEditor">
+          <div class="draft-editor-header">
+            <div class="draft-title-stack">
+              <div class="panel-title" id="draftTitle">草稿编辑</div>
+              <div class="panel-sub" id="draftMeta">-</div>
+            </div>
+            <div class="draft-header-actions">
+              <button class="ghost" id="draftBack">返回草稿箱</button>
+              <a class="ghost" id="draftSourceLink" href="#" target="_blank" rel="noreferrer">打开来源页</a>
+            </div>
+          </div>
+
+          <div class="draft-editor-body">
+            <div class="draft-editor-left">
+              <div class="editor-block">
+                <details class="collected-panel" id="draftCollectedPanel">
+                  <summary>
+                    <span>采集信息（1688，点击展开编辑）</span>
+                    <small>AI 生成前会优先使用这里的内容</small>
+                  </summary>
+                  <div class="collected-panel-body">
+                    <div class="form-grid editor-grid">
+                      <label class="wide full">
+                        <span>来源标题</span>
+                        <input type="text" id="draftCollectedTitle" placeholder="采集标题" />
+                      </label>
+                      <label>
+                        <span>价格</span>
+                        <input type="text" id="draftCollectedPrice" placeholder="价格或区间价格" />
+                      </label>
+                      <label>
+                        <span>起订量</span>
+                        <input type="text" id="draftCollectedMoq" placeholder="例如 2" />
+                      </label>
+                      <label>
+                        <span>单位</span>
+                        <input type="text" id="draftCollectedUnit" placeholder="例如 件" />
+                      </label>
+                      <label class="wide full">
+                        <span>店铺信息</span>
+                        <input type="text" id="draftCollectedShop" placeholder="店铺名 / 店铺链接" />
+                      </label>
+                      <label class="wide full">
+                        <span>类目路径（/ 分隔）</span>
+                        <input type="text" id="draftCollectedCategoryPath" placeholder="一级/二级/三级" />
+                      </label>
+                      <label class="wide full">
+                        <span>属性（每行一条）</span>
+                        <textarea id="draftCollectedAttributesText" rows="5"></textarea>
+                      </label>
+                      <label class="wide full">
+                        <span>详情要点（每行一条）</span>
+                        <textarea id="draftCollectedDetailPointsText" rows="6"></textarea>
+                      </label>
+                      <label class="wide full">
+                        <span>完整采集 JSON（可直接修改）</span>
+                        <textarea id="draftCollectedJson" rows="12"></textarea>
+                      </label>
+                    </div>
+                  </div>
+                </details>
+              </div>
+
+              <div class="editor-block">
+                <div class="editor-block-title">基础信息</div>
+                <div class="form-grid editor-grid">
+                  <label class="wide full">
+                    <span>Offer ID</span>
+                    <input type="text" id="draftFieldOfferId" />
+                  </label>
+                  <label class="wide full">
+                    <span>型号名称（针对合并为一张商品卡片）</span>
+                    <input type="text" id="draftFieldModelName" placeholder="例如：120ml 白色款" />
+                  </label>
+                  <label class="wide is-hidden">
+                    <span>标题（name）</span>
+                    <input type="text" id="draftFieldName" />
+                  </label>
+                  <label class="wide full">
+                    <span>标题（俄文）</span>
+                    <div class="dual-field">
+                      <input type="text" id="draftFieldNameRu" placeholder="请输入俄文标题" />
+                      <div class="dual-preview compact">
+                        <div class="dual-label">中文</div>
+                        <div class="dual-value" id="draftFieldNameZhPreview">-</div>
+                      </div>
+                    </div>
+                  </label>
+                  <label class="wide full">
+                    <span>标签（俄文，#分隔）</span>
+                    <div class="dual-field">
+                      <input type="text" id="draftFieldTagsRu" placeholder="tag1#tag2" />
+                      <div class="dual-preview compact">
+                        <div class="dual-label">中文参考</div>
+                        <div class="dual-value" id="draftFieldTagsZhPreview">-</div>
+                      </div>
+                    </div>
+                  </label>
+                  <label class="wide full">
+                    <span>富内容 JSON（#11254）</span>
+                    <textarea id="draftFieldRichContentJson" rows="8" placeholder="自动生成模板，可手动修改"></textarea>
+                  </label>
+                  <label class="wide full">
+                    <span>富内容图片（拖拽排序 / 删除 / 可从商品图片拖入）</span>
+                    <div class="image-manager">
+                      <div class="image-manager-header">
+                        <span>图片会同步到 JSON 的 blocks</span>
+                        <div class="image-manager-actions">
+                          <input type="text" id="draftRichImageUrlInput" placeholder="粘贴图片 URL 回车添加" />
+                          <button class="ghost" type="button" id="draftRichImageAddBtn">添加</button>
+                        </div>
+                      </div>
+                      <div class="image-list" id="draftRichImageList"></div>
+                    </div>
+                  </label>
+                  <label>
+                    <span>价格</span>
+                    <input type="number" id="draftFieldPrice" step="0.01" />
+                  </label>
+                  <label>
+                    <span>币种代码</span>
+                    <select id="draftFieldCurrency">
+                      <option value="CNY" selected> CNY — 人民币 </option>
+                      <option value="RUB"> RUB — 俄罗斯卢布 </option>
+                      <option value="USD"> USD — 美元 </option>
+                      <option value="EUR"> EUR — 欧元 </option>
+                    </select>
+                  </label>
+                  <label class="is-hidden">
+                    <span>VAT</span>
+                    <input type="text" id="draftFieldVat" value="0" />
+                  </label>
+                  <label class="wide is-hidden">
+                    <span>描述（description）</span>
+                    <textarea id="draftFieldDescription" rows="6"></textarea>
+                  </label>
+                  <label class="wide is-hidden">
+                    <span>标签（#分隔）</span>
+                    <input type="text" id="draftFieldTags" placeholder="标签1#标签2#标签3" />
+                  </label>
+                  <label class="wide full">
+                    <span>描述（俄文）</span>
+                    <div class="dual-field">
+                      <textarea id="draftFieldDescriptionRu" rows="8" placeholder="请输入俄文描述"></textarea>
+                      <div class="dual-preview compact">
+                        <div class="dual-label">中文参考</div>
+                        <div class="dual-value dual-multiline" id="draftFieldDescriptionZhPreview">-</div>
+                      </div>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <div class="editor-block">
+                <div class="editor-block-title">详细信息</div>
+                <div class="form-grid editor-grid">
+                  <label class="wide full">
+                    <span>类目</span>
+                    <div class="category-picker" id="draftCategoryPicker">
+                      <div class="category-actions">
+                        <input type="text" id="draftCategoryDisplay" readonly placeholder="点击选择类目" />
+                        <div class="category-selected" id="draftCategorySelected">未选择</div>
+                      </div>
+                      <div class="category-selects" id="draftCategorySelects"></div>
+                      <input type="hidden" id="draftFieldCategoryId" />
+                    </div>
+                  </label>
+                  <label class="is-hidden">
+                    <span>条码 barcode</span>
+                    <input type="text" id="draftFieldBarcode" />
+                  </label>
+                  <label>
+                    <span>长度 length</span>
+                    <input type="number" id="draftFieldDepth" step="0.01" value="20" />
+                  </label>
+                  <label>
+                    <span>宽度 width</span>
+                    <input type="number" id="draftFieldWidth" step="0.01" value="20" />
+                  </label>
+                  <label>
+                    <span>高度 height</span>
+                    <input type="number" id="draftFieldHeight" step="0.01" value="20" />
+                  </label>
+                  <label>
+                    <span>重量 weight</span>
+                    <input type="number" id="draftFieldWeight" step="0.01" value="100" />
+                  </label>
+                  <input type="hidden" id="draftFieldTypeId" />
+                  <textarea id="draftFieldAttributes" class="is-hidden"></textarea>
+                  <label class="wide full">
+                    <span>类目属性清单（含可选值）</span>
+                    <div class="panel-actions">
+                      <input type="text" id="draftBlockedAttrIdsView" readonly placeholder="未设置全局默认规则" />
+                      <button type="button" class="ghost" id="openBlockedSettingsBtn">去设置</button>
+                    </div>
+                    <div id="draftAttrFields" class="attr-fields"></div>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="draft-editor-right">
+              <div class="editor-block">
+                <div class="editor-block-title">商品图片</div>
+                <div class="image-manager">
+                  <div class="image-manager-header">
+                    <span>拖动排序 / 删除</span>
+                    <div class="image-manager-actions">
+                      <input type="text" id="draftImageUrlInput" placeholder="粘贴图片 URL 回车添加" />
+                      <button class="ghost" id="draftImageAddBtn">添加</button>
+                    </div>
+                  </div>
+                  <div class="image-list" id="draftImageList"></div>
+                </div>
+              </div>
+              <div class="editor-block">
+                <div class="editor-block-title">上架信息</div>
+                <div class="panel-actions">
+                  <button class="ghost" id="draftStatusRefresh">刷新官方状态</button>
+                </div>
+                <div class="publish-summary" id="draftPublishSummary">暂无上架记录</div>
+                <pre class="publish-raw" id="draftPublishRaw">-</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="draft-editor-footer">
+            <div class="form-actions">
+              <button class="ghost" id="draftAIGenerate">AI 生成</button>
+              <button id="draftSave">保存草稿</button>
+              <button id="draftPublish">上架</button>
+              <button class="danger" id="draftDelete">删除</button>
+            </div>
+            <div class="status-row">
+              <div id="draftEditorStatus">等待编辑</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" data-view="settings">
+        <div class="panel settings-layout">
+          <div class="settings-menu">
+            <button class="settings-tab is-active" data-settings="accounts">账号管理</button>
+            <button class="settings-tab" data-settings="model">模型管理</button>
+            <button class="settings-tab" data-settings="data">数据管理</button>
+          </div>
+          <div class="settings-content">
+            <div class="settings-section is-active" data-settings="accounts">
+              <div class="panel-header">
+                <div>
+                  <div class="panel-title">账号管理</div>
+                  <div class="panel-sub">管理 Ozon Seller API Key 与账号 ID。</div>
+                </div>
+                <div class="panel-actions">
+                  <button class="ghost" id="accountRefreshBtn">刷新</button>
+                </div>
+              </div>
+              <div class="list" id="accountList"></div>
+              <div class="panel inner">
+                <div class="panel-title">新增账号</div>
+                <div class="form-grid">
+                  <label class="wide">
+                    <span>账号名称（可选）</span>
+                    <input type="text" id="accountName" />
+                  </label>
+                  <label class="wide">
+                    <span>Seller ID</span>
+                    <input type="text" id="accountSellerId" />
+                  </label>
+                  <label class="wide full">
+                    <span>API Key</span>
+                    <input type="password" id="accountApiKey" />
+                  </label>
+                  <div class="form-actions">
+                    <button id="accountAddBtn">新增账号</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="settings-section" data-settings="model">
+              <div class="panel-header">
+                <div>
+                  <div class="panel-title">模型管理</div>
+                  <div class="panel-sub">管理多个模型接口来源（地址 + API Key），并选择当前来源自动加载可用模型。</div>
+                </div>
+              </div>
+              <div class="panel inner">
+                <div class="panel-title">接口来源管理</div>
+                <div class="form-grid">
+                  <label class="wide">
+                    <span>来源名称</span>
+                    <input type="text" id="modelSourceName" placeholder="例如：主线路" />
+                  </label>
+                  <label class="wide">
+                    <span>模型地址</span>
+                    <input type="text" id="modelSourceApiBase" placeholder="https://xxx/v1" />
+                  </label>
+                  <label class="wide full">
+                    <span>API Key</span>
+                    <input type="password" id="modelSourceApiKey" />
+                  </label>
+                  <div class="form-actions">
+                    <button type="button" class="ghost" id="modelSourceAddBtn">新增来源</button>
+                  </div>
+                </div>
+                <div class="chip-list" id="modelSourceList"></div>
+              </div>
+              <div class="form-grid">
+                <label class="wide">
+                  <span>当前来源地址</span>
+                  <input type="text" id="modelApiBase" />
+                </label>
+                <label class="wide">
+                  <span>当前来源 API Key</span>
+                  <input type="password" id="modelApiKey" />
+                </label>
+                <label class="wide">
+                  <span>当前使用模型</span>
+                  <select id="modelName"></select>
+                </label>
+                <div class="form-actions">
+                  <button class="ghost" id="modelLoadBtn">加载可用模型</button>
+                  <button id="modelSaveBtn">保存设置</button>
+                </div>
+              </div>
+              <div class="status-row">
+                <div id="modelStatus">未加载模型</div>
+              </div>
+              <div class="panel inner">
+                <div class="panel-title">在线可用模型（点击加入列表）</div>
+                <div class="chip-list" id="modelList"></div>
+              </div>
+              <div class="panel inner">
+                <div class="panel-title">聊天测试</div>
+                <textarea id="modelChatInput" placeholder="输入测试提示"></textarea>
+                <button id="modelChatBtn">发送测试消息</button>
+                <textarea id="modelChatOutput" readonly></textarea>
+              </div>
+            </div>
+            <div class="settings-section" data-settings="data">
+              <div class="panel-header">
+                <div>
+                  <div class="panel-title">数据管理</div>
+                  <div class="panel-sub">类目本地库初始化与增量更新。</div>
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="form-actions">
+                  <button class="ghost" id="categoryCatalogInitBtn">初始化类目本地库</button>
+                  <button class="ghost" id="categoryCatalogUpdateBtn">更新类目本地库</button>
+                </div>
+              </div>
+              <div class="status-row">
+                <div id="categoryCatalogInitStatus">类目本地库未初始化</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

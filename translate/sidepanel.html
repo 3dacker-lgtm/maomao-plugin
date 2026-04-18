@@ -1,0 +1,89 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1688 Ozon RU</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <h1>1688 -> Ozon (RU)</h1>
+      </header>
+
+      <details class="settings" id="settingsPanel">
+        <summary>模型/API 设置（可折叠）</summary>
+
+        <label class="label" for="apiBase">API Base (OpenAI兼容)</label>
+        <input id="apiBase" type="text" placeholder="https://api.groq.com/openai/v1/chat/completions" />
+
+        <label class="label" for="apiKey">API Key</label>
+        <input id="apiKey" type="password" placeholder="输入你的API Key" />
+
+        <label class="label" for="modelPreset">模型快捷选择</label>
+        <select id="modelPreset">
+          <option value="custom">自定义模型</option>
+          <option value="gpt-4o-mini">gpt-4o-mini</option>
+          <option value="gpt-4.1-mini">gpt-4.1-mini</option>
+          <option value="llama-3.1-8b-instant">llama-3.1-8b-instant</option>
+          <option value="llama-3.3-70b-versatile">llama-3.3-70b-versatile</option>
+        </select>
+
+        <label class="label" for="model">模型名（自定义时填写）</label>
+        <input id="model" type="text" placeholder="如 qwen/qwen3-32b 或其它可用模型" />
+
+        <div class="actions two">
+          <button id="presetGroqBtn" class="btn secondary">Groq 预设</button>
+          <button id="saveSettingsBtn" class="btn secondary">保存设置</button>
+        </div>
+      </details>
+
+      <section class="output">
+        <div class="row"><h2>标题（中文原文，可编辑）</h2><button class="copy" data-copy="titleZh">复制</button></div>
+        <textarea id="titleZhOut" rows="2"></textarea>
+
+        <div class="row"><h2>标题（俄语）</h2><button class="copy" data-copy="titleRu">复制</button></div>
+        <textarea id="titleRuOut" rows="2" readonly></textarea>
+
+        <div class="row"><h2>标签（中文原文，可编辑）</h2><button class="copy" data-copy="tagsZh">复制</button></div>
+        <textarea id="tagsZhOut" rows="3" placeholder="用逗号或空格分隔"></textarea>
+
+        <div class="row"><h2>标签（俄语 Ozon #格式）</h2><button class="copy" data-copy="tagsRu">复制</button></div>
+        <textarea id="tagsRuOut" rows="3" readonly></textarea>
+
+        <div class="row"><h2>描述（中文原文，可编辑）</h2><button class="copy" data-copy="descZh">复制</button></div>
+        <textarea id="descZhOut" rows="6"></textarea>
+
+        <div class="row"><h2>描述（俄语）</h2><button class="copy" data-copy="descRu">复制</button></div>
+        <textarea id="descRuOut" rows="6" readonly></textarea>
+      </section>
+
+      <section class="images">
+        <div class="row">
+          <h2>商品图片（仅 >= 500x500）</h2>
+          <span id="imgCount" class="muted">0</span>
+        </div>
+        <div class="actions three">
+          <button id="selectAllBtn" class="btn secondary">全选</button>
+          <button id="clearBtn" class="btn secondary">清空</button>
+          <button id="saveBtn" class="btn primary">保存原图</button>
+        </div>
+        <div class="actions one">
+          <button id="saveRuImageBtn" class="btn primary">保存俄文化图片（实验）</button>
+        </div>
+        <div class="hint">俄文化图片会在底部添加俄文标题与标签，便于上架素材整理。</div>
+        <div id="imageList" class="image-list"></div>
+      </section>
+
+      <div class="sticky-bar">
+        <button id="runBtn" class="btn primary">抓取并生成</button>
+        <button id="optimizeBtn" class="btn primary">按中文优化重译</button>
+      </div>
+
+      <p id="status" class="status"></p>
+    </main>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
