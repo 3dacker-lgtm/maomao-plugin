@@ -19,3 +19,11 @@ command = "dotnet run --project D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Ap
 name = "webserver"
 icon = "run"
 command = "dotnet run --project D:\\CodeXDemo\\maomao-plugin-1.1.3\\MaomaoApp.Api\\MaomaoApp.Api.csproj"
+
+[[actions]]
+name = "run"
+icon = "tool"
+command = '''
+Set-Location -LiteralPath 'D:\CodeXDemo\maomao-plugin-1.1.3'
+dotnet run --project D:\CodeXDemo\maomao-plugin-1.1.3\MaomaoApp.Api\MaomaoApp.Api.csproj
+'''
