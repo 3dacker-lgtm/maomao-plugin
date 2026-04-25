@@ -17,8 +17,10 @@ builder.Services.AddSingleton(_ =>
 builder.Services.AddSingleton<DraftRepository>();
 builder.Services.AddSingleton<OzonAccountRepository>();
 builder.Services.AddSingleton<AppSettingRepository>();
+builder.Services.AddSingleton<LocalCacheRepository>();
 builder.Services.AddHttpClient();
 builder.Services.AddSingleton<AppApiService>();
+builder.Services.AddSingleton<CatalogResolverService>();
 
 builder.Services.ConfigureHttpJsonOptions(options =>
 {
@@ -131,13 +133,23 @@ app.MapPost("/api/accounts/{id}/current", (string id, AppApiService service) =>
 app.MapGet("/api/model/settings", (AppApiService service) => Results.Ok(service.GetModelSettings()));
 app.MapPut("/api/model/settings", (SaveModelSettingsRequest request, AppApiService service) =>
 {
-    service.SaveModelSettings(request.ApiBase, request.ApiKey, request.Model, request.Providers, request.CurrentProviderId);
+    service.SaveModelSettings(
+        request.ApiBase,
+        request.ApiKey,
+        request.Model,
+        request.ImageModel,
+        request.Providers,
+        request.CurrentProviderId,
+        request.ImageApiBase,
+        request.ImageApiKey,
+        request.ImageProviders,
+        request.CurrentImageProviderId);
     return Results.Ok(service.GetModelSettings());
 });
 app.MapGet("/api/ozon/attributes/filter", (AppApiService service) => Results.Ok(service.GetBlockedAttributeSettings()));
 app.MapPut("/api/ozon/attributes/filter", (SaveAttributeFilterRequest request, AppApiService service) =>
 {
-    return Results.Ok(service.SaveBlockedAttributeSettings(request.BlockedIds, request.DefaultValueIds, request.DefaultMapText));
+    return Results.Ok(service.SaveBlockedAttributeSettings(request.BlockedIds, request.DefaultValueIds, request.DefaultMapText, request.ScopedDefaultMapText));
 });
 app.MapGet("/api/model/models", async (string? apiBase, string? apiKey, AppApiService service) =>
 {
@@ -162,6 +174,23 @@ app.MapPost("/api/model/chat", async (ModelChatRequest request, AppApiService se
     {
         var output = await service.TestModelChatAsync(request.ApiBase, request.ApiKey, request.Model, request.Prompt);
         return Results.Ok(new { output });
+    }
+    catch (Exception ex)
+    {
+        return Results.BadRequest(new { error = ex.Message });
+    }
+});
+app.MapPost("/api/model/image", async (ModelImageRequest request, AppApiService service) =>
+{
+    if (string.IsNullOrWhiteSpace(request.Prompt))
+    {
+        return Results.BadRequest(new { error = "prompt_required" });
+    }
+
+    try
+    {
+        var result = await service.TestModelImageAsync(request.ApiBase, request.ApiKey, request.Model, request.Prompt, request.Size);
+        return Results.Ok(result);
     }
     catch (Exception ex)
     {
@@ -285,6 +314,39 @@ app.MapPost("/api/ozon/categories/attribute/values", async (CategoryAttributeVal
         return Results.BadRequest(new { error = ex.Message });
     }
 });
+app.MapPost("/api/ozon/catalog/resolver/recommend", async (CatalogResolverRecommendRequest request, CatalogResolverService service) =>
+{
+    try
+    {
+        return Results.Ok(await service.RecommendForDraftAsync(request));
+    }
+    catch (Exception ex)
+    {
+        return Results.BadRequest(new { error = ex.Message });
+    }
+});
+app.MapPost("/api/ozon/catalog/resolver/schema", async (CatalogResolverSchemaRequest request, CatalogResolverService service) =>
+{
+    try
+    {
+        return Results.Ok(await service.LoadEditorSchemaAsync(request));
+    }
+    catch (Exception ex)
+    {
+        return Results.BadRequest(new { error = ex.Message });
+    }
+});
+app.MapPost("/api/ozon/catalog/resolver/options", async (CatalogResolverOptionsRequest request, CatalogResolverService service) =>
+{
+    try
+    {
+        return Results.Ok(await service.LoadAttributeOptionsAsync(request));
+    }
+    catch (Exception ex)
+    {
+        return Results.BadRequest(new { error = ex.Message });
+    }
+});
 app.MapPost("/api/ozon/categories/attributes/local", async (CategoryAttributesRequest request, AppApiService service) =>
 {
     if (string.IsNullOrWhiteSpace(request.CategoryId))
@@ -302,19 +364,54 @@ app.MapPost("/api/ozon/categories/attributes/local", async (CategoryAttributesRe
         return Results.BadRequest(new { error = ex.Message });
     }
 });
-app.MapPost("/api/ozon/catalog/init", (CatalogInitRequest request, AppApiService service) =>
+app.MapPost("/api/ozon/catalog/warehouse/sync/start", (AppApiService service) =>
 {
     try
     {
-        var status = service.StartCategoryCatalogInit(request.ForceRefresh, request.UpdateOnly);
-        return Results.Ok(status);
+        return Results.Ok(service.StartCatalogWarehouseSync());
     }
     catch (Exception ex)
     {
         return Results.BadRequest(new { error = ex.Message });
     }
 });
-app.MapGet("/api/ozon/catalog/init/status", (AppApiService service) => Results.Ok(service.GetCategoryCatalogInitStatus()));
+app.MapPost("/api/ozon/catalog/warehouse/sync/restart-values", (AppApiService service) =>
+{
+    try
+    {
+        return Results.Ok(service.RestartCatalogWarehouseValueSync());
+    }
+    catch (Exception ex)
+    {
+        return Results.BadRequest(new { error = ex.Message });
+    }
+});
+app.MapGet("/api/ozon/catalog/warehouse/sync/status", (AppApiService service) => Results.Ok(service.GetCatalogWarehouseSyncStatus()));
+app.MapGet("/api/ozon/catalog/warehouse/stats", (AppApiService service) => Results.Ok(service.GetCatalogWarehouseStats()));
+app.MapPost("/api/ozon/catalog/warehouse/attribute-zh-clean", (AppApiService service) =>
+{
+    try
+    {
+        return Results.Ok(service.CleanDirtyAttributeZhMappings());
+    }
+    catch (Exception ex)
+    {
+        return Results.BadRequest(new { error = ex.Message });
+    }
+});
+app.MapGet("/api/ozon/local/translations", (AppApiService service) => Results.Ok(service.GetLocalTranslationMap()));
+app.MapPost("/api/ozon/catalog/warehouse/zh-backfill/start", (AppApiService service) =>
+{
+    try
+    {
+        return Results.Ok(service.StartLocalZhBackfill());
+    }
+    catch (Exception ex)
+    {
+        return Results.BadRequest(new { error = ex.Message });
+    }
+});
+app.MapGet("/api/ozon/catalog/warehouse/zh-backfill/status", (AppApiService service) => Results.Ok(service.GetLocalZhBackfillStatus()));
 
 app.MapPost("/api/ozon/categories/recommend", async (CategoryRecommendRequest request, AppApiService service) =>
 {
@@ -498,39 +595,18 @@ app.MapPost("/api/report", (JsonElement request, AppApiService service) =>
     return Results.Ok(new { draft.Id, draft.Source, draft.Status, draft.CreatedAt });
 });
 
-await app.Services.GetRequiredService<AppApiService>().WarmupCategoryTreeCacheAsync();
+app.Lifetime.ApplicationStarted.Register(() =>
+{
+    _ = Task.Run(async () =>
+    {
+        try
+        {
+            await app.Services.GetRequiredService<AppApiService>().WarmupCategoryTreeCacheAsync();
+        }
+        catch
+        {
+            // ignore warmup failures
+        }
+    });
+});
 app.Run();
-
-public sealed record CreateAccountRequest(string? Name, string? SellerId, string? ApiKey, bool? SetCurrent);
-public sealed record ModelProviderRequest(string? Id, string? Name, string? ApiBase, string? ApiKey);
-public sealed record SaveModelSettingsRequest(string? ApiBase, string? ApiKey, string? Model, List<ModelProviderRequest>? Providers, string? CurrentProviderId);
-public sealed record SaveAttributeFilterRequest(string? BlockedIds, string? DefaultValueIds, string? DefaultMapText);
-public sealed record ModelChatRequest(string? ApiBase, string? ApiKey, string? Model, string? Prompt);
-public sealed record ProductListWebRequest(string? OfferIds, string? ProductIds, int? Limit, string? LastId);
-public sealed record OrderListWebRequest(string? Statuses, string? Since, string? To, int? Limit, int? Offset);
-public sealed record CategoryTreeRequest(bool ForceRefresh = false);
-public sealed record CategoryTranslateRequest(List<string>? Names);
-public sealed record CategoryAttributesRequest(string? CategoryId, string? TypeId);
-public sealed record CategoryAttributesFullRequest(string? CategoryId, string? TypeId, int? ValuesLimit, bool? IncludeValues);
-public sealed record CategoryAttributeValuesRequest(string? CategoryId, string? TypeId, string? AttributeId, bool? ForceRefresh);
-public sealed record CatalogInitRequest(bool ForceRefresh = false, bool UpdateOnly = false);
-public sealed record CategoryRecommendRequest(
-    string? Title,
-    string? Description,
-    List<string>? Tags,
-    string? ApiBase,
-    string? ApiKey,
-    string? Model);
-public sealed record CategoryRequiredAutofillRequest(
-    long DescriptionCategoryId,
-    long? TypeId,
-    string? ModelName,
-    string? Title,
-    string? Description,
-    List<string>? Tags,
-    JsonElement? Attributes,
-    string? ApiBase,
-    string? ApiKey,
-    string? Model);
-public sealed record UpdateDraftPayloadRequest(JsonElement Payload);
-public sealed record DraftStatusUpdateRequest(string Status);

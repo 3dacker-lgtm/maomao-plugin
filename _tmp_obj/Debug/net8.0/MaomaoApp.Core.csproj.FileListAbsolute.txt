@@ -1,5 +1,0 @@
-D:\CodeXDemo\maomao-plugin-1.1.3\_tmp_obj\Debug\net8.0\MaomaoApp.Core.csproj.AssemblyReference.cache
-D:\CodeXDemo\maomao-plugin-1.1.3\_tmp_obj\Debug\net8.0\MaomaoApp.Core.GeneratedMSBuildEditorConfig.editorconfig
-D:\CodeXDemo\maomao-plugin-1.1.3\_tmp_obj\Debug\net8.0\MaomaoApp.Core.AssemblyInfoInputs.cache
-D:\CodeXDemo\maomao-plugin-1.1.3\_tmp_obj\Debug\net8.0\MaomaoApp.Core.AssemblyInfo.cs
-D:\CodeXDemo\maomao-plugin-1.1.3\_tmp_obj\Debug\net8.0\MaomaoApp.Core.csproj.CoreCompileInputs.cache

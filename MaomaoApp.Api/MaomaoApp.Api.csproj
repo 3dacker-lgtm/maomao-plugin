@@ -4,6 +4,25 @@
     <ProjectReference Include="..\MaomaoApp.Core\MaomaoApp.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Content Update="data\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="data\*.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
+  <Target Name="CopySeedDbAfterPublish" AfterTargets="Publish">
+    <MakeDir Directories="$(PublishDir)data" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\data\ozon.db"
+          DestinationFiles="$(PublishDir)data\ozon.db"
+          SkipUnchangedFiles="true"
+          Condition="Exists('$(MSBuildProjectDirectory)\\data\\ozon.db')" />
+  </Target>
+
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>enable</Nullable>

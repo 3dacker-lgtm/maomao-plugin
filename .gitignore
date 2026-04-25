@@ -1,1 +1,14 @@
 gitdb/
+**/bin/
+**/obj/
+_build*/
+_tmpbuild/
+_tmp_build/
+_tmp_obj/
+publish/
+MaomaoApp.Api/data/*.db
+MaomaoApp.Api/data/*.db-*
+*.log
+*.tmp
+temp.txt
+tree.txt
